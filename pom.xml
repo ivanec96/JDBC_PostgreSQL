@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.futbol</groupId>
-    <artifactId>JDBC_Futbol</artifactId>
+    <artifactId>JDBC_Escuela</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>

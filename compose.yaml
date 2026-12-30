@@ -2,7 +2,7 @@
 services:
   postgres:
     image: postgres:17
-    container_name: futbol-db
+    container_name: escuela-db
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB}
@@ -11,7 +11,7 @@ services:
     ports:
       - "5433:5432"
     volumes:
-      - "futbol-db_data:/var/lib/postgresql/data"
+      - "escuela-db_data:/var/lib/postgresql/data"
 
 volumes:
-  futbol-db_data:
+  escuela-db_data:

@@ -15,5 +15,5 @@ public class Profesor {
 
     private int id;
     private String nombre;
-    private List<Curso> listaCursos;
+    private List<Curso> cursos;
 }

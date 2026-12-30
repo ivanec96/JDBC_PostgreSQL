@@ -10,8 +10,8 @@ import java.util.List;
 
 public interface GenericoDao <E, ID> {
 
-    int insertOne (E entity);
-    int updateOne (E entity);
+    boolean insertOne (E entity);
+    int updateOne (ID atributoID, E entity);
     int deleteOne (ID atributoID);
     E findById (ID atributoID);
     List<E> findAll();
